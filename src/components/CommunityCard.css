@@ -1,0 +1,114 @@
+.community-section {
+  padding: 20px 16px 30px;
+}
+
+.community-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 36px;
+  font-weight: 800;
+  color: #ee4d2d;
+  margin-bottom: 24px;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.community-card {
+ background: linear-gradient(180deg, #d6e7f3 0%, #edf7ff 100%);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+  border: 2px solid #d8ebff;
+}
+
+.community-top {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.community-top img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.community-top h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 700;
+}
+.community-card:first-child h3 {
+  color: #0a8deb;
+}
+
+.community-card:last-child h3 {
+  color: #07418d;
+}
+
+.community-top p {
+  margin: 0;
+  color: #555;
+  line-height: 1.7;
+  font-size: 19px;
+}
+
+.community-card a {
+  text-decoration: none;
+}
+
+.zalo-btn,
+.facebook-btn {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.zalo-btn {
+  background: linear-gradient(90deg, #2ea7ff, #0078ff);
+}
+
+.zalo-btn:hover {
+  transform: translateY(-2px);
+}
+
+.facebook-btn {
+  background: linear-gradient(90deg, #1877f2, #0d5bd7);
+}
+
+.facebook-btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-title {
+    font-size: 26px;
+  }
+
+  .community-top img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .community-top h3 {
+    font-size: 20px;
+  }
+}

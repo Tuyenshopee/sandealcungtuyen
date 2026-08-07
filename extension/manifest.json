@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Săn Deal Cùng Tuyền",
+  "description": "Lấy link tiếp thị Shopee nhanh.",
+  "version": "1.0.0",
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Săn Deal Cùng Tuyền"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "permissions": [
+    "storage",
+    "cookies",
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://affiliate.shopee.vn/*",
+    "https://*.shopee.vn/*"
+  ]
+}

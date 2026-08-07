@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Hoàn Tiền Cùng Tuyền - Admin</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💰 Hoàn Tiền Cùng Tuyền</h1>
+
+    <p class="subtitle">
+        Quản lý Link Hoàn Tiền Shopee
+    </p>
+
+    <!-- =========================
+     Tìm kiếm khách
+========================= -->
+
+<div class="card">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="🔍 Tìm tên khách hoặc mã khách..."
+    onkeypress="if(event.key==='Enter') searchCustomer()"
+>
+
+<br><br>
+
+<div class="search-buttons">
+
+    <button onclick="searchCustomer()">
+        🔍 Tìm kiếm
+    </button>
+
+    <button
+        class="secondary-btn"
+        onclick="clearSearch()"
+    >
+        ↻ Làm mới
+    </button>
+
+</div>
+
+<!-- =========================
+     Thêm khách
+========================= -->
+
+<div class="card">
+
+    <h2>➕ Thêm khách</h2>
+
+    <input
+        type="text"
+        id="newCustomerName"
+        placeholder="Tên khách"
+    >
+
+    <br><br>
+
+    <input
+        type="text"
+        id="newCustomerId"
+        placeholder="Mã khách"
+    >
+
+    <br><br>
+
+    <textarea
+        id="newShopeeLink"
+        placeholder="Dán Link Shopee..."
+    ></textarea>
+
+    <br><br>
+
+    <button onclick="addCustomer()">
+        ➕ Thêm vào hàng đợi
+    </button>
+
+</div>
+
+    <!-- =========================
+         Dashboard
+    ========================== -->
+
+    <div class="card dashboard-card">
+
+    <h2>📊 Hôm nay</h2>
+
+    <div class="stats-grid">
+
+        <div class="stat-box">
+
+            <div class="stat-icon">📥</div>
+
+            <div class="stat-title">
+                Link mới
+            </div>
+
+            <div
+                class="stat-number"
+                id="totalLinks"
+            >
+                0
+            </div>
+
+        </div>
+
+        <div class="stat-box">
+
+            <div class="stat-icon">🟠</div>
+
+            <div class="stat-title">
+                Chờ xử lý
+            </div>
+
+            <div
+                class="stat-number"
+                id="waitingCount"
+            >
+                0
+            </div>
+
+        </div>
+
+        <div class="stat-box">
+
+            <div class="stat-icon">✅</div>
+
+            <div
+                class="stat-title"
+            >
+                Đã xử lý
+            </div>
+
+            <div
+                class="stat-number"
+                id="completedCount"
+            >
+                0
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- =========================
+         Hàng đợi
+    ========================== -->
+
+    <div class="card">
+
+        <h2>📥 Hàng đợi xử lý</h2>
+
+        <div id="waitingList">
+
+            Chưa có khách nào.
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+         Xử lý khách
+    ========================== -->
+
+    <div class="card">
+
+    <h2>📋 Xử lý khách</h2>
+
+    <label>
+        <b>📦 Link Shopee</b>
+    </label>
+
+    <textarea
+        id="customerLink"
+        readonly
+        placeholder="Chọn khách ở trên..."
+    ></textarea>
+
+    <br><br>
+
+    <button onclick="copyShopeeLink()">
+        📋 Copy Link Shopee
+    </button>
+
+    <br><br>
+
+    <label>
+        <b>🎁 Link Affiliate</b>
+    </label>
+
+    <textarea
+        id="affiliateLink"
+        placeholder="Dán Link Affiliate..."
+    ></textarea>
+
+    <br><br>
+
+    <button
+        id="sendBtn"
+        onclick="sendAffiliate()"
+    >
+        🚀 Gửi cho khách
+    </button>
+
+</div>
+
+
+    <!-- =========================
+         Lịch sử xử lý
+    ========================== -->
+
+    <div class="card">
+
+        <h2>📜 Lịch sử xử lý</h2>
+
+        <div id="history">
+
+            Chưa có dữ liệu.
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     JavaScript
+========================== -->
+
+<script src="../database/db.js"></script>
+
+<script src="storage.js"></script>
+
+<script src="dashboard.js"></script>
+
+<script src="waiting.js"></script>
+
+<script src="processing.js"></script>
+
+<script src="history.js"></script>
+
+<script src="search.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+<div id="toast"></div>
+
+</html>

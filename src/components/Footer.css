@@ -1,0 +1,25 @@
+
+.footer {
+  margin-top: 25px;
+  background: linear-gradient(90deg, #ff6a2b, #ee4d2d);
+  padding: 14px 20px;
+  text-align: center;
+  color: #fff;
+  border-top: 3px solid #ffb088;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.footer-text strong {
+  font-weight: 700;
+}
+
+.footer-copy {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: .95;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Săn Deal Cùng Tuyền</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h2>🛒 Săn Deal Cùng Tuyền</h2>
+
+    <p class="desc">
+      Dán link Shopee để tạo link tiếp thị
+    </p>
+
+    <textarea
+      id="linkInput"
+      placeholder="https://s.shopee.vn/..."
+    ></textarea>
+
+    <button id="generateBtn">
+      🚀 LẤY LINK
+    </button>
+
+    <div id="loading" class="loading">
+      Đang xử lý...
+    </div>
+
+    <textarea
+      id="result"
+      readonly
+      placeholder="Link sẽ hiện ở đây..."
+    ></textarea>
+
+    <button id="copyBtn">
+      📋 COPY
+    </button>
+
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+
+</html>

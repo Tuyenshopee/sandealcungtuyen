@@ -1,0 +1,35 @@
+.notice-card {
+  background: #fcf7ed;
+  border-left: 6px solid #ee4d2d;
+  border-radius: 20px;
+  padding: 24px;
+  margin: 24px 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+}
+
+.notice-card h2 {
+  margin: 0 0 18px;
+  color: #ee4d2d;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.notice-text {
+  color: #444;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.notice-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notice-card li {
+  margin-bottom: 18px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #252424;
+}
